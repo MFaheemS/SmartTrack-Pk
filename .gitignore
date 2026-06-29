@@ -7,6 +7,13 @@ build/
 *.env.local
 prisma/migrations/
 
+# Python
+apps/ml/venv/
+apps/ml/__pycache__/
+apps/ml/**/__pycache__/
+apps/ml/*.pyc
+apps/ml/models/*.pkl
+
 # OS
 .DS_Store
 Thumbs.db
